@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: whitesmoke;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding: 2rem;
+
+  .left {
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+
+    h3 {
+      font-weight: 500;
+    }
+  }
+  button {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 3rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+main {
+  .top {
+    /* background: red; */
+    overflow: hidden;
+    font-size: 8vw;
+    text-align: center;
+
+    h1{
+        color: gray;
+    }
+  }
+
+  .down {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 2rem;
+    overflow: hidden;
+    /* background: rgb(0, 255, 26); */
+    font-size: 6vw;
+    text-align: center;
+
+    h1{
+        font-weight: 700;
+        width: 80%;
+        color: gray;
+    }
+
+    div {
+      background: #1b1b1b;
+      width: 20%;
+      padding: 1rem;
+      border-radius: 1rem;
+
+      h1 {
+        font-size: 1rem;
+        text-align: left;
+        margin-top: 1rem;
+        color: gray;
+      }
+      p {
+        span{
+            color: gray;
+        }
+        font-size: 1rem;
+      }
+    }
+  }
+}
