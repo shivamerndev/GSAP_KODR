@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-block: 1rem;
+
+  button {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    color: white;
+    font-weight: 700;
+    border-radius: 0.5rem;
+
+    background: linear-gradient(
+      to top right,
+      rgb(54, 114, 114),
+      rgb(98, 55, 55),
+      rgb(68, 89, 34),
+      rgb(76, 63, 37)
+    );
+  }
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+
+  .box:nth-child(2) {
+    background-image: url(https://st1.bollywoodlife.com/wp-content/uploads/2018/10/cid-meme1.jpg);
+  }
+
+  .box:nth-child(4) {
+    background-image: url(https://st1.bollywoodlife.com/wp-content/uploads/2018/10/cid-meme1.jpg);
+  }
+  .box {
+    background-image: url(http://www.scrolldroll.com/wp-content/uploads/2020/08/iska-matlab-samjhe-daya-CID-memes.jpg);
+    /* margin-bottom: 1rem; */
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    background-position: center;
+    width: 15rem;
+    height: 10rem;
+    text-align: center;
+    align-content: center;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+    border-radius: 0.5rem;
+  }
+}
