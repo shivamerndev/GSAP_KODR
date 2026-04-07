@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion Studio | GSAP Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div id="loader" aria-hidden="true">
+        <div class="loader-panel">
+            <span class="loader-tag">Building the experience</span>
+            <div class="loader-copy">
+                <p class="loader-title">LOADING...</p>
+            </div>
+            <div class="loader-progress">
+                <div class="loader-track">
+                    <span class="loader-fill"></span>
+                </div>
+                <p class="loader-count">0%</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#top">Swaraj Motion</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="#gallery">Gallery</a>
+                <a href="#story">Process</a>
+                <a href="#showcase">Showcase</a>
+            </nav>
+            <a class="nav-cta" href="#showcase">Start a concept</a>
+        </header>
+
+        <main class="hero" id="top">
+            <div class="hero-copy">
+                <span class="eyebrow reveal-up">Scroll-crafted digital storytelling</span>
+                <h1 class="reveal-up">A modern GSAP landing page with bold color, cleaner UX, and cinematic motion.</h1>
+                <p class="hero-text reveal-up">
+                    The interface now uses a deep midnight base with coral, aqua, and sand highlights so every card,
+                    button, and section feels premium while staying easy to read.
+                </p>
+                <div class="hero-actions reveal-up">
+                    <a class="primary-button" href="#gallery">Explore the visuals</a>
+                    <a class="secondary-button" href="#story">See the process</a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="orb orb-one"></div>
+                <div class="orb orb-two"></div>
+                <article class="main-card">
+                    <span class="card-chip">Live direction</span>
+                    <h2>Designed for premium first impressions</h2>
+                    <p>Balanced typography, soft-glass surfaces, and motion cues that guide the eye from hero to
+                        showcase.</p>
+                    <div class="signal-bars" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </article>
+                <article class="float-card float-card-top">
+                    <span>Palette</span>
+                    <strong>Coral + Aqua + Sand</strong>
+                    <p>Warm highlights over a midnight base.</p>
+                </article>
+                <article class="float-card float-card-bottom">
+                    <span>Motion UX</span>
+                    <strong>Scroll that feels guided</strong>
+                    <p>Clear pacing, reveal rhythm, and pinned storytelling.</p>
+                </article>
+            </div>
+
+        </main>
+        <ul class="hero-stats">
+            <li class="reveal-up">
+                <strong>04</strong>
+                <span>Signature scenes</span>
+            </li>
+            <li class="reveal-up">
+                <strong>90%</strong>
+                <span>Smoother visual hierarchy</span>
+            </li>
+            <li class="reveal-up">
+                <strong>100%</strong>
+                <span>Responsive layout flow</span>
+            </li>
+        </ul>
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading reveal-on-scroll">
+                <span class="eyebrow">Visual language</span>
+                <h2>Curated scenes with stronger depth, spacing, and scan-friendly copy.</h2>
+                <p>Each card uses tighter contrast, cleaner overlays, and more deliberate hover states so the gallery
+                    feels editorial instead of generic.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <article class="gallery-card reveal-on-scroll">
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
+                            alt="Coastal cliffs at golden hour">
+                    </figure>
+                    <div class="gallery-copy">
+                        <span>Scene 01</span>
+                        <h3>Golden horizons with immersive layering</h3>
+                        <p>Large visuals, warm accents, and subtle gradients create a softer luxury feel.</p>
+                    </div>
+                </article>
+
+                <article class="gallery-card reveal-on-scroll">
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=1200&q=80"
+                            alt="Modern city street at dusk">
+                    </figure>
+                    <div class="gallery-copy">
+                        <span>Scene 02</span>
+                        <h3>Sharper composition for cleaner storytelling</h3>
+                        <p>Spacing and contrast now keep text readable even with bold image-led cards.</p>
+                    </div>
+                </article>
+
+                <article class="gallery-card reveal-on-scroll">
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80"
+                            alt="Forest road surrounded by trees">
+                    </figure>
+                    <div class="gallery-copy">
+                        <span>Scene 03</span>
+                        <h3>Responsive cards that keep their impact</h3>
+                        <p>The grid collapses gracefully on smaller screens without losing hierarchy or rhythm.</p>
+                    </div>
+                </article>
+
+                <article class="gallery-card reveal-on-scroll">
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3b99?auto=format&fit=crop&w=1200&q=80"
+                            alt="Mountain lake under a dramatic sky">
+                    </figure>
+                    <div class="gallery-copy">
+                        <span>Scene 04</span>
+                        <h3>Motion-ready surfaces for better interaction</h3>
+                        <p>Cards feel tactile through blur, borders, and shadow treatment instead of heavy decoration.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="story-section" id="story">
+            <div class="story-panel reveal-on-scroll">
+                <span class="eyebrow">User experience</span>
+                <h2>Made to feel easier to navigate, easier to trust, and more memorable.</h2>
+                <p>
+                    The new structure adds clear entry points, stronger section breaks, and calmer content density.
+                    Instead of one long animation demo, the page now feels like a polished concept site.
+                </p>
+            </div>
+
+            <div class="feature-list">
+                <article class="feature-card reveal-on-scroll">
+                    <span class="feature-number">01</span>
+                    <h3>Stronger hierarchy</h3>
+                    <p>Headlines, support text, and actions are grouped with clear rhythm so visitors know where to
+                        look first.</p>
+                </article>
+                <article class="feature-card reveal-on-scroll">
+                    <span class="feature-number">02</span>
+                    <h3>Better color balance</h3>
+                    <p>Midnight blue grounds the page while coral and aqua highlights add energy without becoming
+                        harsh.</p>
+                </article>
+                <article class="feature-card reveal-on-scroll">
+                    <span class="feature-number">03</span>
+                    <h3>More intentional motion</h3>
+                    <p>Animations now support the layout, revealing content progressively instead of overwhelming it.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="showcase-intro reveal-on-scroll">
+            <span class="eyebrow">Pinned showcase</span>
+            <h2>Scroll into a horizontal sequence that turns the final section into a guided presentation.</h2>
+        </section>
+
+        <section class="pin-wrap" id="showcase">
+            <div class="pin-track">
+                <article class="pin-card">
+                    <span>Direction</span>
+                    <h3>Warm editorial palette</h3>
+                    <p>Coral CTAs and aqua glows create contrast while the sand text softens the overall tone.</p>
+                </article>
+                <article class="pin-card">
+                    <span>Interaction</span>
+                    <h3>Guided section reveals</h3>
+                    <p>Each transition carries the eye forward so the experience feels paced instead of abrupt.</p>
+                </article>
+                <article class="pin-card">
+                    <span>Responsiveness</span>
+                    <h3>Desktop drama, mobile clarity</h3>
+                    <p>The layout compresses into clean vertical stacks and a swipeable card rail on smaller screens.
+                    </p>
+                </article>
+                <article class="pin-card">
+                    <span>Outcome</span>
+                    <h3>More modern overall UX</h3>
+                    <p>The page now feels like a real brand concept with depth, structure, and conversion-focused
+                        polish.</p>
+                </article>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <p>Built with GSAP for smooth, modern storytelling.</p>
+            <a href="#top">Back to top</a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
